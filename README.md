@@ -1,1 +1,1 @@
-This is my AP CSA final project. It is a text based game that uses a space theme. It runs on java code.
+This is my AP CSA final project. It is a text based game that requires you to manage your resources in space based on random events (similar in mechanics to the Oregon Trail). It runs on java code. To run the program, download the bigProject folder and run the App.java file from the src folder in any code editor that can run Java.
